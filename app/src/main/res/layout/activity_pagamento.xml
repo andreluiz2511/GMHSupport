@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0E1113"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="28dp"
+            android:paddingBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/barlow_condensed_semibold"
+                    android:text="Pagar com Pix"
+                    android:textColor="#FFFFFF"
+                    android:textSize="24sp" />
+
+                <ImageView
+                    android:id="@+id/btnFechar"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:alpha="0.5"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Fechar"
+                    android:padding="3dp"
+                    android:src="@drawable/ic_close" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_card_suave"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:id="@+id/tvChamado"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/barlow_regular"
+                    android:maxLines="1"
+                    android:textColor="#80FFFFFF"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvValor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/barlow_condensed_semibold"
+                    android:text="—"
+                    android:textColor="#FFFFFF"
+                    android:textSize="34sp" />
+
+                <TextView
+                    android:id="@+id/tvExplicacaoPix"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/barlow_regular"
+                    android:text="O chamado entra na fila assim que o pagamento for confirmado."
+                    android:textColor="#B3FFFFFF"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <ProgressBar
+                android:id="@+id/progresso"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="24dp" />
+
+            <TextView
+                android:id="@+id/tvMensagem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_card_suave"
+                android:fontFamily="@font/barlow_semibold"
+                android:padding="12dp"
+                android:textColor="#DDA15E"
+                android:textSize="13sp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/painelPix"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Text.GMH.Secao"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp"
+                    android:text="PAGUE COM PIX" />
+
+                <ImageView
+                    android:id="@+id/ivQrPix"
+                    android:layout_width="220dp"
+                    android:layout_height="220dp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="12dp"
+                    android:background="#FFFFFF"
+                    android:contentDescription="QR code do Pix"
+                    android:padding="8dp" />
+
+                <TextView
+                    android:id="@+id/tvValidade"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="@font/barlow_semibold"
+                    android:gravity="center"
+                    android:textColor="#B3FFFFFF"
+                    android:textSize="12sp" />
+
+                <TextView
+                    style="@style/Text.GMH.Secao"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="PIX COPIA E COLA" />
+
+                <TextView
+                    android:id="@+id/tvCodigoPix"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_card_suave"
+                    android:fontFamily="monospace"
+                    android:maxLines="4"
+                    android:ellipsize="end"
+                    android:padding="12dp"
+                    android:textColor="#B3FFFFFF"
+                    android:textIsSelectable="true"
+                    android:textSize="12sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCopiar"
+                    style="@style/Widget.GMH.Button.Outline"
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:text="Copiar código" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnNovoPix"
+                    style="@style/Widget.GMH.Button.Outline"
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:text="Gerar novo Pix"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/barlow_regular"
+                    android:text="Abra o app do seu banco e leia o QR code (de outro celular) ou use Pix copia e cola. A confirmação chega sozinha em alguns segundos; se demorar, toque em JÁ PAGUEI."
+                    android:textColor="#99FFFFFF"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/painelCartao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Text.GMH.Secao"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp"
+                    android:text="PAGUE COM CARTÃO" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="@font/barlow_regular"
+                    android:text="O pagamento é feito na página segura do Mercado Pago: crédito em até 6x ou débito. Os dados do cartão não passam pelo GMH Support. Depois de pagar, volte para o app."
+                    android:textColor="#B3FFFFFF"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAbrirCheckout"
+                    style="@style/Widget.GMH.Button.Outline"
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="14dp"
+                    android:text="Abrir página do Mercado Pago" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btnTrocarForma"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="?attr/selectableItemBackground"
+                android:fontFamily="@font/barlow_semibold"
+                android:paddingVertical="6dp"
+                android:textColor="#94BCE3"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:fontFamily="@font/barlow_regular"
+                android:gravity="center"
+                android:text="Pagamento processado pelo Mercado Pago."
+                android:textColor="#66FFFFFF"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_barra_inferior"
+        android:paddingHorizontal="28dp"
+        android:paddingVertical="12dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPagar"
+            style="@style/Widget.GMH.Button"
+            android:layout_width="match_parent"
+            android:enabled="false"
+            android:text="Já paguei" />
+    </FrameLayout>
+</LinearLayout>

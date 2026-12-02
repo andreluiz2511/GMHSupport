@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gmh_bg">#0E1113</color>
+    <color name="gmh_surface">#161A1D</color>
+    <color name="gmh_card">#1AFFFFFF</color>
+    <color name="gmh_stroke">#4DFFFFFF</color>
+
+    <color name="gmh_primary">#5980A6</color>
+    <color name="gmh_accent">#94BCE3</color>
+    <color name="gmh_accent_10">#1A94BCE3</color>
+    <color name="gmh_accent_60">#9994BCE3</color>
+
+    <color name="gmh_text">#FFFFFFFF</color>
+    <color name="gmh_text_secondary">#B3FFFFFF</color>
+    <color name="gmh_text_tertiary">#80FFFFFF</color>
+    <color name="gmh_on_primary">#0E1113</color>
+
+    <color name="status_aberto">#94BCE3</color>
+    <color name="status_atendimento">#DDA15E</color>
+    <color name="status_aguardando">#A396D4</color>
+    <color name="status_resolvido">#74B58E</color>
+
+    <color name="prioridade_critica">#D47F7F</color>
+    <color name="prioridade_alta">#DDA15E</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

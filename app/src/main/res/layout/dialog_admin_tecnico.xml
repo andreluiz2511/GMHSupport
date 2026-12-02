@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="8dp">
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/barlow_semibold"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="1dp"
+            android:textSize="11sp" />
+
+        <LinearLayout
+            android:id="@+id/dados"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerCertidao"
+            style="@style/Widget.GMH.Button.Outline"
+            android:layout_width="match_parent"
+            android:layout_marginTop="12dp"
+            android:text="VER CERTIDÃO" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/barlow_regular"
+            android:text="Antes de aprovar: confira se o nome e o CPF da certidão batem com o cadastro, se ela foi emitida há menos de 90 dias e se o resultado é &quot;nada consta&quot;. Você pode validar a autenticidade no site do órgão emissor."
+            android:textColor="#80FFFFFF"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

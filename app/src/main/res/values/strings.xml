@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">GMH Support</string>
+
+    <string name="logo_letra">G</string>
+    <string name="logo_gmh">GMH </string>
+    <string name="logo_support">SUPPORT</string>
+    <string name="logo_subtitulo">CENTRAL DE ATENDIMENTO TÉCNICO</string>
+    <string name="versao_app">Versão\nGMH v1.0</string>
+
+    <string name="login_titulo">Entrar na sua conta</string>
+    <string name="label_email">E-mail:</string>
+    <string name="label_senha">Senha:</string>
+    <string name="hint_email">seuemail@exemplo.com</string>
+    <string name="hint_senha">Sua senha</string>
+    <string name="btn_entrar">Entrar</string>
+    <string name="btn_esqueci_senha">Esqueci minha senha</string>
+</resources>

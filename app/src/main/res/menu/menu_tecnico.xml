@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_fila" android:icon="@drawable/ic_fila" android:title="Fila" />
+    <item android:id="@+id/nav_atendimentos" android:icon="@drawable/ic_lista" android:title="Meus atendimentos" />
+    <item android:id="@+id/nav_perfil_tecnico" android:icon="@drawable/ic_person" android:title="Perfil" />
+</menu>

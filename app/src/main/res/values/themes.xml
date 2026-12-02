@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.GMHsupport" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/gmh_primary</item>
+        <item name="colorOnPrimary">@color/gmh_on_primary</item>
+        <item name="colorSecondary">@color/gmh_accent</item>
+        <item name="colorError">@color/prioridade_critica</item>
+        <item name="colorSurface">@color/gmh_surface</item>
+        <item name="colorOnSurface">@color/gmh_text</item>
+        <item name="android:colorBackground">@color/gmh_bg</item>
+        <item name="android:windowBackground">@color/gmh_bg</item>
+
+        <item name="android:fontFamily">@font/barlow_regular</item>
+        <item name="fontFamily">@font/barlow_regular</item>
+        <item name="android:textColorPrimary">@color/gmh_text</item>
+        <item name="android:textColorSecondary">@color/gmh_text_secondary</item>
+        <item name="android:textColorHint">@color/gmh_text_tertiary</item>
+    </style>
+
+    <style name="Theme.GMHsupport" parent="Base.Theme.GMHsupport" />
+</resources>

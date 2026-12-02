@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="8dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/barlow_regular"
+        android:text="Use quando o serviço for mais complexo ou diferente do que o cliente pediu. O atendimento fica pausado até ele responder. Só é possível pedir uma vez."
+        android:textColor="#B3FFFFFF"
+        android:textSize="13sp" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilValorAdicional"
+        style="@style/Widget.GMH.TextField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:prefixText="R$ "
+        app:prefixTextColor="@color/gmh_text_secondary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etValorAdicional"
+            style="@style/Widget.GMH.EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="0,00"
+            android:inputType="phone"
+            android:maxLength="9" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilMotivoAdicional"
+        style="@style/Widget.GMH.TextField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etMotivoAdicional"
+            style="@style/Widget.GMH.EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top"
+            android:hint="Motivo: o que mudou e por que custa mais"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLength="1000"
+            android:minLines="3" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>
